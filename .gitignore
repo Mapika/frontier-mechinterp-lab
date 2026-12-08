@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+lab_artifacts/
+*.safetensors
+*.pt
+*.bin
+instructor_grader_suite.json
+*solution*
+generate_organisms.py
