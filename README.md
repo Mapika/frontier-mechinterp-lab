@@ -22,6 +22,12 @@ A graduate / upper-level undergraduate mechanistic interpretability lab (~2h liv
 
 ---
 
+## Visual Roadmap
+| Live Session (Parts 1–3) | Take-Home Audit (Part 4) |
+| :---: | :---: |
+| ![Part 1](assets/fig1_adl_patchscope.jpg) | ![Part 2](assets/fig2_transcoder_dark_matter.jpg) |
+| ![Part 3](assets/fig3_crosscoder_l1_vs_btk.jpg) | ![Part 4](assets/fig4_blind_forensic_audit.jpg) |
+
 ## Literature References
 1. Marks et al. (Anthropic Alignment Science, 2025) — *Auditing Language Models for Hidden Objectives*
 2. Minder, Dumas, Slocum, Casademunt, Holmes, West & Nanda (ICLR 2026) — *Narrow Finetuning Leaves Clearly Readable Traces in Activation Differences*
